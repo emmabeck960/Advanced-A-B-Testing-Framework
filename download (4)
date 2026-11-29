@@ -1,0 +1,32 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Private notes — never push
+interview-notes.md
+*.private.md
+notes/
+
+# MovieLens raw data (~1 GB, too big for git; download instructions in README)
+data/raw/
+data/processed/
+data/*.parquet
+data/*.csv
+data/*.zip
+
+# Notebook outputs
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Generated figures + intermediate results (canonical outputs stay committed)
+figures/scratch/
+results/scratch/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.DS_Store

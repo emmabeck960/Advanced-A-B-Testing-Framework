@@ -1,0 +1,26 @@
+[project]
+name = "ab-testing-cuped"
+version = "0.1.0"
+description = "Industry-grade A/B testing on MovieLens 25M: CUPED variance reduction, guardrail metrics, power analysis, sequential testing"
+requires-python = "==3.12.*"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "statsmodels>=0.14",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "jupyter>=1.1",
+    "ipykernel>=6.29",
+    "pyarrow>=17.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.6",
+    "pytest>=8.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

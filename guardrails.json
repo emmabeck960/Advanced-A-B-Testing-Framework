@@ -1,0 +1,44 @@
+{
+  "primary": "active_days_per_month_obs",
+  "guardrails": [
+    "ratings_per_month",
+    "avg_rating",
+    "returned"
+  ],
+  "results": [
+    {
+      "metric": "active_days_per_month_obs",
+      "abs_diff": 0.004118430665370557,
+      "rel_lift": 0.03776232276965568,
+      "raw_p": 0.24543270114855315,
+      "bonferroni_p": 0.9817308045942126,
+      "bh_p": 0.3272436015314042
+    },
+    {
+      "metric": "ratings_per_month",
+      "abs_diff": -0.019199392258340997,
+      "rel_lift": -0.027266581447376915,
+      "raw_p": 0.5786826731158388,
+      "bonferroni_p": 1.0,
+      "bh_p": 0.5786826731158388
+    },
+    {
+      "metric": "avg_rating",
+      "abs_diff": 0.018896311619102768,
+      "rel_lift": 0.005223900732258285,
+      "raw_p": 0.10830715971359871,
+      "bonferroni_p": 0.43322863885439483,
+      "bh_p": 0.3272436015314042
+    },
+    {
+      "metric": "returned",
+      "abs_diff": 0.0016399420941908133,
+      "rel_lift": 0.024214088542295356,
+      "raw_p": 0.19077029428490672,
+      "bonferroni_p": 0.7630811771396269,
+      "bh_p": 0.3272436015314042
+    }
+  ],
+  "primary_significant_raw": false,
+  "any_guardrail_flagged_bh": false
+}
